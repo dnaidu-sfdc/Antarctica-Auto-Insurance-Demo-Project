@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>AAA Quote</label>
+    <pluralLabel>AAA Quotes</pluralLabel>
+    <nameField>
+        <label>Quote Number</label>
+        <type>AutoNumber</type>
+        <displayFormat>Q-{000000}</displayFormat>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ReadWrite</sharingModel>
+    <enableActivities>true</enableActivities>
+    <enableFeeds>true</enableFeeds>
+
+    <fields>
+        <fullName>AAA_Account__c</fullName>
+        <label>Customer Account</label>
+        <type>Lookup</type>
+        <referenceTo>Account</referenceTo>
+        <relationshipLabel>Quotes</relationshipLabel>
+        <relationshipName>AAA_Quotes</relationshipName>
+        <required>true</required>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Status__c</fullName>
+        <label>Status</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>true</sorted>
+                <value>
+                    <fullName>In Progress</fullName>
+                    <default>true</default>
+                    <label>In Progress</label>
+                </value>
+                <value>
+                    <fullName>Offered</fullName>
+                    <default>false</default>
+                    <label>Offered</label>
+                </value>
+                <value>
+                    <fullName>Bound</fullName>
+                    <default>false</default>
+                    <label>Bound</label>
+                </value>
+                <value>
+                    <fullName>Declined</fullName>
+                    <default>false</default>
+                    <label>Declined</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Total_Premium__c</fullName>
+        <label>Total Premium</label>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <required>false</required>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Vehicle__c</fullName>
+        <label>Vehicle</label>
+        <type>Lookup</type>
+        <referenceTo>AAA_Vehicle__c</referenceTo>
+        <relationshipLabel>Quotes</relationshipLabel>
+        <relationshipName>AAA_Quote_Vehicles</relationshipName>
+        <required>true</required>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Primary_Driver__c</fullName>
+        <label>Primary Driver</label>
+        <type>Lookup</type>
+        <referenceTo>AAA_Driver__c</referenceTo>
+        <relationshipLabel>Quotes</relationshipLabel>
+        <relationshipName>AAA_Quote_Drivers</relationshipName>
+        <required>true</required>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Term_Months__c</fullName>
+        <label>Term (Months)</label>
+        <type>Number</type>
+        <precision>3</precision>
+        <scale>0</scale>
+        <required>true</required>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Quoted_On__c</fullName>
+        <label>Quoted On</label>
+        <type>DateTime</type>
+        <required>false</required>
+    </fields>
+
+</CustomObject>

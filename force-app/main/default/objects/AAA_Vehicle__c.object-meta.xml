@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>AAA Vehicle</label>
+    <pluralLabel>AAA Vehicles</pluralLabel>
+    <nameField>
+        <label>Vehicle Name</label>
+        <type>Text</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ReadWrite</sharingModel>
+
+    <fields>
+        <fullName>AAA_VIN__c</fullName>
+        <label>VIN</label>
+        <length>30</length>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Year__c</fullName>
+        <label>Year</label>
+        <type>Number</type>
+        <precision>4</precision>
+        <scale>0</scale>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Make__c</fullName>
+        <label>Make</label>
+        <length>80</length>
+        <type>Text</type>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Model__c</fullName>
+        <label>Model</label>
+        <length>80</length>
+        <type>Text</type>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Usage__c</fullName>
+        <label>Usage</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <value>
+                    <fullName>Pleasure</fullName>
+                    <default>true</default>
+                    <label>Pleasure</label>
+                </value>
+                <value>
+                    <fullName>Commute</fullName>
+                    <default>false</default>
+                    <label>Commute</label>
+                </value>
+                <value>
+                    <fullName>Business</fullName>
+                    <default>false</default>
+                    <label>Business</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Annual_Mileage__c</fullName>
+        <label>Annual Mileage</label>
+        <type>Number</type>
+        <precision>6</precision>
+        <scale>0</scale>
+    </fields>
+</CustomObject>

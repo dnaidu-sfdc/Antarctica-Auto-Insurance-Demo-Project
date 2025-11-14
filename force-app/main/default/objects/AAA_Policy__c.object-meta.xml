@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>AAA Policy</label>
+    <pluralLabel>AAA Policies</pluralLabel>
+    <nameField>
+        <label>Policy Number</label>
+        <type>AutoNumber</type>
+        <displayFormat>POL-{000000}</displayFormat>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <sharingModel>ReadWrite</sharingModel>
+    <enableActivities>true</enableActivities>
+    <enableFeeds>true</enableFeeds>
+
+    <fields>
+        <fullName>AAA_Account__c</fullName>
+        <label>Customer Account</label>
+        <type>Lookup</type>
+        <referenceTo>Account</referenceTo>
+        <relationshipLabel>Policies</relationshipLabel>
+        <relationshipName>AAA_Policies</relationshipName>
+        <required>true</required>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Quote__c</fullName>
+        <label>Source Quote</label>
+        <type>Lookup</type>
+        <referenceTo>AAA_Quote__c</referenceTo>
+        <relationshipLabel>Policies from Quote</relationshipLabel>
+        <relationshipName>AAA_Policies_From_Quote</relationshipName>
+        <required>false</required>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Effective_Date__c</fullName>
+        <label>Effective Date</label>
+        <type>Date</type>
+        <required>true</required>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Expiry_Date__c</fullName>
+        <label>Expiry Date</label>
+        <type>Date</type>
+        <required>true</required>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Premium__c</fullName>
+        <label>Written Premium</label>
+        <type>Currency</type>
+        <precision>18</precision>
+        <scale>2</scale>
+        <required>true</required>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Status__c</fullName>
+        <label>Status</label>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>true</sorted>
+                <value>
+                    <fullName>Bound</fullName>
+                    <default>true</default>
+                    <label>Bound</label>
+                </value>
+                <value>
+                    <fullName>Cancelled</fullName>
+                    <default>false</default>
+                    <label>Cancelled</label>
+                </value>
+                <value>
+                    <fullName>Expired</fullName>
+                    <default>false</default>
+                    <label>Expired</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Vehicle__c</fullName>
+        <label>Primary Vehicle</label>
+        <type>Lookup</type>
+        <referenceTo>AAA_Vehicle__c</referenceTo>
+        <relationshipLabel>Policies</relationshipLabel>
+        <relationshipName>AAA_Policy_Vehicles</relationshipName>
+        <required>true</required>
+    </fields>
+
+    <fields>
+        <fullName>AAA_Primary_Driver__c</fullName>
+        <label>Primary Driver</label>
+        <type>Lookup</type>
+        <referenceTo>AAA_Driver__c</referenceTo>
+        <relationshipLabel>Policies</relationshipLabel>
+        <relationshipName>AAA_Policy_Drivers</relationshipName>
+        <required>true</required>
+    </fields>
+
+</CustomObject>
